@@ -1,0 +1,21 @@
+type Employee {
+    id: ID!
+    firstName: String
+    lastName: String
+    designation: String
+}
+
+type Query {
+    getEmployee(id: ID!): Employee
+}
+
+input EmployeeInput {
+    id: Int
+    firstName: String
+    lastName: String
+    designation: String
+}
+
+type Mutation {
+    createEmployee(employee: EmployeeInput): Employee
+}
