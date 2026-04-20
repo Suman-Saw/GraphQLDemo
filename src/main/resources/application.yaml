@@ -6,7 +6,7 @@ spring:
     # Replace 'localhost:5432' with your host and 'your_db_name' with DemoDB
     url: jdbc:postgresql://localhost:5432/DemoDB
     username: postgres
-    password: root
+    password: 
     driver-class-name: org.postgresql.Driver
 
   jpa:
